@@ -7,7 +7,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://hgv-backend.onrender.com/$1"
+      "destination": "https://hgv-backend-hhvr.onrender.com/$1"
     }
   ]
 }
